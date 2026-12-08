@@ -1,0 +1,265 @@
+/* ⌘ Taste product page (/commandTaste/).
+   The page wears the site: Montserrat, paper, ink, one accent.
+   The app inside the frame wears the product: SF Pro and SF Mono, warm paper,
+   hairlines, Flare as the one highlight. Lobe hues appear only on rooms. */
+
+.ct-page {
+  --ct-paper: #f4f3ef;
+  --ct-raised: #ffffff;
+  --ct-panel: #ecebe6;
+  --ct-ink: #181817;
+  --ct-sec: #5f5d57;
+  --ct-mut: #86847d;
+  --ct-div: #dedcd5;
+  --flare: #ff6b00;
+  --fr: #ff4f8b;
+  --pa: #1fb8ff;
+  --te: #ffc400;
+  --oc: #2ee06a;
+  --in: #00d9c0;
+  --ce: #9b6bff;
+  --sf: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+  --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+/* ----- Hero ----- */
+
+.ct-stage {
+  padding: clamp(6.5rem, 13vw, 9rem) 0 clamp(3rem, 6vw, 4.5rem);
+  overflow-x: clip;
+}
+.ct-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: clamp(1.5rem, 4vw, 4rem);
+  align-items: end;
+}
+.ct-hero h1 {
+  font-size: clamp(3rem, 2rem + 5vw, 5.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  margin: 0 0 0.9rem;
+  white-space: nowrap;
+}
+.ct-cmd { font-family: var(--sf); font-weight: 600; margin-right: 0.04em; }
+.ct-sub { margin: 0 0 1.5rem; font-size: clamp(1.125rem, 1rem + 0.6vw, 1.4rem); font-weight: 600; line-height: 1.35; max-width: 20ch; }
+.ct-hero .lede { max-width: 40ch; margin-bottom: 1.75rem; }
+.ct-hero .pd-meta { margin: 0; }
+.studio h2 { max-width: 15ch; }
+.ct-page .btn { border-radius: 999px; }
+
+/* ----- App frame ----- */
+
+.ct-frame {
+  margin: clamp(2.5rem, 5vw, 3.5rem) 0 0;
+  padding: clamp(0.6rem, 2vw, 1.75rem);
+  background: var(--surface);
+  border-radius: var(--r-panel);
+}
+.ct-frame figcaption { margin: 0.9rem 0.25rem 0; font-size: 0.8125rem; color: var(--muted); }
+
+.ct-win {
+  display: grid;
+  grid-template-columns: 12.5rem minmax(0, 1fr) 18.5rem;
+  min-height: 31rem;
+  background: var(--ct-raised);
+  border: 1px solid var(--ct-div);
+  border-radius: 12px;
+  overflow: hidden;
+  font: 13px/1.45 var(--sf);
+  color: var(--ct-ink);
+  box-shadow: 0 34px 60px -38px rgba(27, 27, 27, 0.4);
+  -webkit-font-smoothing: antialiased;
+}
+.ct-win kbd { font: 600 12px var(--mono); }
+.ct-side, .ct-det { background: var(--ct-paper); padding: 0.85rem 0.7rem; }
+.ct-side { border-right: 1px solid var(--ct-div); }
+.ct-det { border-left: 1px solid var(--ct-div); display: flex; flex-direction: column; gap: 0.75rem; padding: 1rem; }
+.ct-lights { display: flex; gap: 7px; margin: 0.1rem 0.3rem 1rem; }
+.ct-lights b { width: 11px; height: 11px; border-radius: 50%; background: var(--ct-div); }
+.ct-lock { display: flex; align-items: center; gap: 0.45rem; font-weight: 600; font-size: 14px; margin: 0 0.4rem 0.6rem; }
+.ct-lock kbd { border: 1px solid var(--ct-div); border-radius: 5px; padding: 1px 5px; }
+.ct-grp { font: 500 10.5px var(--mono); letter-spacing: 0.05em; color: var(--ct-mut); margin: 0.9rem 0.4rem 0.35rem; }
+.ct-det .ct-grp { margin: 0.2rem 0 0; }
+.ct-it { display: flex; justify-content: space-between; padding: 0.35rem 0.5rem; border-radius: 6px; color: var(--ct-sec); }
+.ct-it.on { background: var(--ct-panel); color: var(--ct-ink); font-weight: 500; }
+.ct-it span:last-child { font: 11.5px var(--mono); color: var(--ct-mut); }
+.ct-sw { display: inline-block; width: 9px; height: 9px; border-radius: 2px; margin-right: 0.5rem; background: var(--c); }
+
+.ct-lh { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 0.75rem 1rem; border-bottom: 1px solid var(--ct-div); }
+.ct-lh > span { font: 11.5px var(--mono); color: var(--ct-mut); }
+.ct-search { flex: 1; max-width: 17rem; height: 30px; display: flex; align-items: center; padding: 0 0.65rem; border: 1px solid var(--ct-div); border-radius: 7px; color: var(--ct-mut); }
+.ct-row { display: grid; grid-template-columns: 26px minmax(0, 1fr) auto; gap: 0.75rem; align-items: start; padding: 0.7rem 1rem; border-bottom: 1px solid var(--ct-div); }
+.ct-row.on { background: var(--ct-ink); color: var(--ct-paper); }
+.ct-row.on .ct-src, .ct-row.on .ct-meta { color: inherit; opacity: 0.7; border-color: currentColor; }
+.ct-src { width: 26px; height: 26px; display: grid; place-items: center; border: 1px solid var(--ct-div); border-radius: 7px; font-weight: 600; font-size: 12px; color: var(--ct-sec); }
+.ct-txt { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.ct-txt.code { font: 12.5px/1.5 var(--mono); }
+.ct-meta { font: 11.5px var(--mono); color: var(--ct-mut); text-align: right; white-space: nowrap; }
+.ct-meta em { display: block; font-style: normal; margin-top: 3px; }
+
+.ct-chips { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.ct-chips span { font-size: 12px; padding: 0.25rem 0.55rem; border: 1px solid var(--ct-div); border-radius: 6px; color: var(--ct-sec); }
+.ct-chips span.on { border-color: var(--ct-ink); color: var(--ct-ink); }
+.ct-rule { padding: 0.75rem; background: var(--ct-raised); border: 1px solid var(--ct-div); border-radius: 8px; }
+.ct-rule p { margin: 0 0 0.55rem; font-size: 14px; line-height: 1.45; }
+.ct-rule small { display: block; font: 11px var(--mono); color: var(--ct-mut); margin-bottom: 0.7rem; }
+.ct-acts { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.ct-acts span { font-size: 12.5px; padding: 0.35rem 0.6rem; border: 1px solid var(--ct-div); border-radius: 7px; }
+/* Approve is the screen's one highlight: Flare as a 20% hue in clear glass. */
+.ct-acts .go { font-weight: 600; background: rgba(255, 107, 0, 0.16); border-color: rgba(255, 107, 0, 0.45); }
+.ct-split { display: flex; margin-top: auto; border: 1px solid var(--ct-div); border-radius: 7px; overflow: hidden; font-size: 12.5px; }
+.ct-split span { flex: 1; padding: 0.45rem 0.6rem; text-align: center; }
+.ct-split span + span { border-left: 1px solid var(--ct-div); color: var(--ct-sec); }
+
+/* ----- Shared bits ----- */
+
+.ct-key {
+  font: 500 0.8em var(--mono);
+  padding: 0.1em 0.4em;
+  border: 1px solid var(--line);
+  border-bottom-width: 2px;
+  border-radius: 5px;
+  background: #fff;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.ct-keys h3 .ct-key { font-size: 0.85em; }
+
+/* ----- Rooms ----- */
+
+.ct-rooms { display: grid; gap: clamp(1.25rem, 3vw, 2rem); }
+/* The plate is the app's night plate: bone beads on warm black. */
+.ct-plate {
+  position: relative;
+  margin: 0;
+  background: #0d0d0c;
+  border-radius: var(--r-panel);
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  min-height: 20rem;
+  max-height: 36rem;
+  width: 100%;
+}
+.ct-plate canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 0.6s cubic-bezier(0.2, 0.8, 0, 1); }
+.ct-plate.ready canvas { opacity: 1; }
+.ct-plate figcaption {
+  position: absolute;
+  inset: auto 1.1rem 0.9rem 1.1rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  font: 0.6875rem var(--mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(237, 236, 232, 0.5);
+  pointer-events: none;
+}
+.ct-plate-fallback { display: none; position: absolute; inset: 0; margin: 0; place-items: center; padding: 2rem; text-align: center; color: rgba(237, 236, 232, 0.7); font-size: 0.9375rem; }
+.ct-plate.no-gl .ct-plate-fallback { display: grid; }
+.ct-plate.no-gl figcaption { display: none; }
+.ct-roomlist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(6, auto);
+  grid-auto-flow: column;
+  column-gap: clamp(1.5rem, 4vw, 3rem);
+  border-top: 1px solid var(--line);
+}
+.ct-roomlist li {
+  display: grid;
+  grid-template-columns: 2rem 7.5rem minmax(0, 1fr);
+  gap: 0.6rem;
+  align-items: baseline;
+  padding: 0.7rem 0.4rem;
+  border-bottom: 1px solid var(--line);
+  border-radius: 4px;
+}
+.ct-roomlist li { cursor: default; }
+.ct-roomlist li:hover, .ct-roomlist li:focus-visible { background: var(--surface); }
+.ct-roomlist li:focus-visible { outline-offset: -2px; }
+.ct-roomlist .n { font: 0.75rem var(--mono); color: var(--muted); }
+.ct-roomlist b { font-weight: 700; font-size: 0.9375rem; }
+.ct-roomlist span:last-child { font-size: 0.9375rem; color: var(--muted); line-height: 1.5; }
+.ct-roomlist small { display: block; margin-top: 0.15rem; font: 0.72rem var(--mono); color: var(--muted); opacity: 0.85; }
+/* Hatching marks what stays out of reach, the same rule the app uses. */
+.ct-private {
+  margin: 1.25rem 0 0;
+  padding: 0.9rem 1rem;
+  font-size: 0.9375rem;
+  color: var(--muted);
+  border: 1px dashed rgba(27, 27, 27, 0.25);
+  border-radius: var(--r-card);
+  background: repeating-linear-gradient(45deg, transparent 0 6px, rgba(27, 27, 27, 0.05) 6px 7px);
+}
+.ct-private strong { color: var(--ink); }
+
+/* ----- Export ----- */
+
+.ct-export {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: start;
+}
+.ct-files { margin-top: 1.25rem !important; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.ct-files code { font: 0.78rem var(--mono); padding: 0.3rem 0.55rem; background: var(--surface); border-radius: 6px; color: var(--ink); }
+.ct-code { position: relative; }
+.ct-code pre {
+  margin: 0;
+  padding: 1.4rem;
+  background: var(--ink);
+  color: var(--band-text);
+  border-radius: var(--r-card);
+  font: 0.8125rem/1.65 var(--mono);
+  overflow-x: auto;
+}
+.ct-code pre .c { color: var(--band-muted); }
+.ct-copy {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  min-height: 2.25rem;
+  padding: 0 0.9rem;
+  font-family: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--band-text);
+  background: transparent;
+  border: 1px solid var(--band-line);
+  border-radius: 999px;
+  cursor: pointer;
+}
+.ct-copy:hover { border-color: var(--band-text); }
+
+/* ----- Responsive ----- */
+
+@media (max-width: 1080px) {
+  .ct-win { grid-template-columns: minmax(0, 1fr) 17rem; }
+  .ct-side { display: none; }
+}
+@media (max-width: 900px) {
+  .ct-hero, .ct-export { grid-template-columns: minmax(0, 1fr); }
+  .ct-roomlist { grid-template-columns: minmax(0, 1fr); grid-auto-flow: row; grid-template-rows: none; }
+}
+@media (max-width: 680px) {
+  .ct-win { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+  .ct-det { border-left: 0; border-top: 1px solid var(--ct-div); }
+  .ct-row:nth-child(n+6) { display: none; }
+  .ct-meta em { display: none; }
+}
+@media (max-width: 640px) {
+  .ct-roomlist li { grid-template-columns: 1.6rem minmax(0, 1fr); row-gap: 0.2rem; }
+  .ct-roomlist span:last-child { grid-column: 2; }
+  .ct-hero h1 { white-space: normal; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ct-plate canvas { transition: none; }
+}
+@media (max-width: 640px) {
+  .ct-plate { aspect-ratio: 4 / 3; min-height: 0; }
+  .ct-plate-hint { display: none; }
+}
