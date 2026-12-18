@@ -1,6 +1,6 @@
 # overscrolltactics.com
 
-Company site for **OverscrollTactics LLC** (operating name: OTC Games) — home of
+Company site for **Overscroll Tactics Company LLC** (operating name: OTC) — home of
 **PlayDraft**, a social drafting game for iPhone.
 
 Static site, no build step: hand-written HTML/CSS/JS, self-hosted Montserrat,

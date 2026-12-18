@@ -3,29 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OTC Games — OverscrollTactics LLC</title>
-<meta name="description" content="OTC Games is the independent game studio of OverscrollTactics LLC, maker of PlayDraft, a social drafting game for iPhone.">
+<title>OTC — Overscroll Tactics Company LLC</title>
+<meta name="description" content="OTC is the one-person studio of Overscroll Tactics Company LLC, maker of PlayDraft for iPhone and ⌘ Taste and LoopStack for Mac.">
 <link rel="canonical" href="https://overscrolltactics.com/">
 <meta name="theme-color" content="#faf9f7">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:title" content="OTC Games — OverscrollTactics LLC">
-<meta property="og:description" content="Independent game studio behind PlayDraft, a social drafting game for iPhone.">
+<meta property="og:title" content="OTC — Overscroll Tactics Company LLC">
+<meta property="og:description" content="A one-person studio. Three free apps for iPhone and Mac.">
 <meta property="og:url" content="https://overscrolltactics.com/">
-<meta property="og:image" content="https://overscrolltactics.com/assets/img/logo.svg">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://overscrolltactics.com/assets/img/otc-social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The OTC logo: the mark beside the letters OTC.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/montserrat-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "OTC Games",
-  "legalName": "OverscrollTactics LLC",
+  "name": "OTC",
+  "legalName": "Overscroll Tactics Company LLC",
   "url": "https://overscrolltactics.com/",
-  "logo": "https://overscrolltactics.com/assets/img/logo.svg",
+  "logo": "https://overscrolltactics.com/assets/img/otc-social.png",
   "email": "rdeboer@overscrolltactics.com",
-  "description": "OTC Games is the independent game studio of OverscrollTactics LLC, maker of PlayDraft, a social drafting game for iPhone.",
+  "description": "OTC is the one-person studio of Overscroll Tactics Company LLC, maker of PlayDraft for iPhone and ⌘ Taste and LoopStack for Mac.",
   "brand": { "@type": "Brand", "name": "PlayDraft" }
 }
 </script>
@@ -39,17 +42,17 @@
     <img class="brand-type" src="/assets/img/type.svg" alt="OTC" width="78" height="26">
   </a>
   <nav class="site-nav" aria-label="Site">
-    <a href="/playdraft.html">PlayDraft</a>
-    <a href="#studio">Studio</a>
-    <a href="#contact">Contact</a>
+    <a href="/#apps">Apps</a>
+    <a href="/#studio">Studio</a>
+    <a href="/support.html">Support</a>
   </nav>
 </header>
 
 <main>
 <section class="hero" id="hero">
-  <h1 class="visually-hidden">OTC Games — the independent game studio of OverscrollTactics LLC</h1>
+  <h1 class="visually-hidden">OTC — the independent studio of Overscroll Tactics Company LLC</h1>
 
-  <div class="lockup" id="lockup" role="img" aria-label="OTC Games">
+  <div class="lockup" id="lockup" role="img" aria-label="OTC">
     <!-- Burn-off bloom. Its own SVG so it can overflow into the paper —
          the lockup SVG has to stay clipped or the falling pieces would
          show above the canvas. Sits behind the lockup, so the glow only
@@ -67,7 +70,7 @@
         <!-- Arcade readout wipe. The rect starts fully left of the wordmark
              and steps right in twelve cells — roughly a glyph per cell, so
              the name types itself on the way a high-score line does. -->
-        <clipPath id="otc-type-wipe"><rect class="type-wipe" x="158" y="28" width="346" height="156"/></clipPath>
+        <clipPath id="otc-type-wipe"><rect class="type-wipe" x="158" y="28" width="346" height="126"/></clipPath>
         <!-- The cutter pass. Two rects sweep with the blade: one reveals the
              mark behind it, one hides the stack ahead of it. Both rest open
              so the finished mark survives no-JS and between replays. The
@@ -117,33 +120,36 @@
            doing its first job. -->
       <rect class="cut-bar" x="-4" y="-1" width="4" height="184.5"/>
       <g class="type" clip-path="url(#otc-type-wipe)">
-        <polygon points="337.15 143.12 310.96 119.31 310.95 143.12 337.15 143.12"/>
-        <polygon points="378.58 143.12 378.46 119.52 352.33 143.12 378.58 143.12"/>
-        <path d="M347.79,147.23l-3.08,2.78-3.06-2.78h-30.71l-.02,32.2,13.1-.06.07-29.6,1.42-.74,19.18,18.01,20.23-18.56.33,30.96,13.52-.1-.17-32.11h-30.81ZM323.71,148.55c.08-.62.71-.76,1.17-.23l-1.17.23Z"/>
-        <polygon points="407.65 143.12 407.74 132.22 440.37 132.19 440.33 120.34 394.23 120.31 394.21 143.12 407.65 143.12"/>
-        <polygon points="407.66 155.59 436.22 155.45 436.23 147.23 394.21 147.23 394.18 179.39 440.33 179.41 440.36 167.56 407.7 167.66 407.66 155.59"/>
-        <path d="M468.94,143.12c-2.32-.86-3.64-3.03-3.53-5.59.12-2.96,2.4-5.4,6.03-5.41l28.49-.06-.08-11.68-31.12.17c-10.18.06-16.57,8.61-16.49,17.91.02,1.63.26,3.19.67,4.66h16.03Z"/>
-        <path d="M496.61,147.23h-41.91c2.99,4.88,8.48,8.02,15.2,8.04l13.51.05c4.29.02,6.98,3.02,6.57,7.07-.3,2.98-2.98,5.32-6.77,5.32l-30.28.02-.03,11.76,34.2-.42c10.27-.13,16.16-8.84,16-18.05-.1-5.78-2.49-10.7-6.49-13.79Z"/>
-        <polygon points="280.17 143.12 267.02 118.86 253.5 143.12 280.17 143.12"/>
-        <polygon points="251.21 147.23 233.41 179.17 248.51 179.31 265.33 147.23 251.21 147.23"/>
-        <polygon points="268.49 147.23 275.2 159.87 265.02 159.98 265.15 170.59 280.19 170.76 284.86 179.35 299.63 179.02 282.39 147.23 268.49 147.23"/>
-        <path d="M373,81.75l11.75,9.24c-12.39,15.83-34.83,19.24-51.39,8.25-16.53-10.98-21.1-32.46-10.7-49.26,6.59-10.65,17.91-16.87,29.71-17.45,12.45-.61,24.17,4.26,32.32,14.77l-12.12,8.75c-8.25-11.28-23.36-12.31-33.11-3.58-9.94,8.91-9.69,24.39.01,33.11,9.99,8.98,25.1,7.93,33.53-3.83Z"/>
-        <polygon points="284.65 104.06 269.94 104.36 269.79 47.37 246.07 47.35 246.12 33.42 308.3 33.47 308.13 47.36 284.79 47.34 284.65 104.06"/>
-        <path d="M233.86,47.54c-9.68-12.82-26.04-17.92-41.35-13.36-14.26,4.25-25.67,16.77-27,32.72l-.2,18.16,13.83.26.37,10.63,16.09.15.09,9.27c19.65,2.06,37.98-7.13,43.66-25.54,3.57-11.56,1.54-22.99-5.49-32.29ZM202.93,91.55c-7.14-.37-4.7-9.8-11.31-8.85-5,.72-8.28-1.69-9.9-6.17-2.51-6.92-1.15-14.36,3.25-20.44,3.95-5.45,10.72-9.52,18.63-9.55,12.53-.06,22.72,10.48,22.46,22.68-.26,12.19-10.35,22.98-23.13,22.33Z"/>
-        <path d="M197.45,147.23l-.04,10.41,17,.39c-1.67,11.9-20.01,13.54-29.37,7.03-5.49-3.82-7.8-10.17-7.29-16.56.03-.42.08-.84.15-1.27h-13.35c-.95,9.7,2.39,19.49,10.5,25.77,11.8,9.14,28.61,9.56,41.39,2.42,5.55-3.1,9.94-8.67,10.03-14.64l.2-13.55h-29.21Z"/>
-        <path d="M178.89,143.12c1.27-3.65,3.59-7.11,7.1-9.15,9.3-5.39,20.91-4.19,28.12,4.05l9.14-8.56c-7.3-8.2-16.92-10.63-27.21-10.38-13.14.31-24.91,7.62-29.38,19.19-.61,1.59-1.1,3.22-1.47,4.86h13.7Z"/>
+        <!-- OTC alone, 1.5x, centred on the mark's height (Dec 2026: GAMES dropped). -->
+        <g transform="matrix(1.5 0 0 1.5 -82.66 -12.54)">
+          <path d="M373,81.75l11.75,9.24c-12.39,15.83-34.83,19.24-51.39,8.25-16.53-10.98-21.1-32.46-10.7-49.26,6.59-10.65,17.91-16.87,29.71-17.45,12.45-.61,24.17,4.26,32.32,14.77l-12.12,8.75c-8.25-11.28-23.36-12.31-33.11-3.58-9.94,8.91-9.69,24.39.01,33.11,9.99,8.98,25.1,7.93,33.53-3.83Z"/>
+          <polygon points="284.65 104.06 269.94 104.36 269.79 47.37 246.07 47.35 246.12 33.42 308.3 33.47 308.13 47.36 284.79 47.34 284.65 104.06"/>
+          <path d="M233.86,47.54c-9.68-12.82-26.04-17.92-41.35-13.36-14.26,4.25-25.67,16.77-27,32.72l-.2,18.16,13.83.26.37,10.63,16.09.15.09,9.27c19.65,2.06,37.98-7.13,43.66-25.54,3.57-11.56,1.54-22.99-5.49-32.29ZM202.93,91.55c-7.14-.37-4.7-9.8-11.31-8.85-5,.72-8.28-1.69-9.9-6.17-2.51-6.92-1.15-14.36,3.25-20.44,3.95-5.45,10.72-9.52,18.63-9.55,12.53-.06,22.72,10.48,22.46,22.68-.26,12.19-10.35,22.98-23.13,22.33Z"/>
+        </g>
       </g>
       <!-- The wipe's leading edge, made visible: one accent bar that steps
            across with the reveal and goes out as the last glyph lands. -->
-      <rect class="type-caret" x="500" y="28" width="4" height="156"/>
+      <rect class="type-caret" x="500" y="31" width="4" height="120"/>
     </svg>
     <button class="lockup-replay" id="replay" aria-label="Replay the logo animation" title="Replay"></button>
   </div>
   <script>document.getElementById('hero').classList.add('play')</script>
 
-  <p class="hero-line">The independent game studio behind <strong>PlayDraft</strong>.</p>
-  <div class="hero-cta"><a class="btn" href="#playdraft">See PlayDraft</a></div>
-  <a class="scroll-cue" href="#playdraft" aria-hidden="true" tabindex="-1"></a>
+  <p class="hero-line">A one-person studio. <strong>Three free apps</strong> for iPhone and Mac.</p>
+  <div class="hero-cta"><a class="btn" href="#apps">See the apps</a></div>
+  <a class="scroll-cue" href="#apps" aria-hidden="true" tabindex="-1"></a>
+</section>
+
+<section class="apps" id="apps" aria-labelledby="apps-title">
+  <div class="wrap">
+    <p class="kicker"><span class="tick" aria-hidden="true"></span>Apps</p>
+    <h2 id="apps-title">Three apps, all free.</h2>
+    <ul class="app-list">
+      <li><a href="/playdraft.html"><img class="prod-icon" src="/assets/img/playdraft-icon.png" alt="" width="52" height="52"><b>PlayDraft</b><span class="d">Draft anything with your friends.</span><span class="tag">iPhone</span></a></li>
+      <li><a href="/commandTaste/"><img class="prod-icon" src="/assets/img/command-taste-icon.png" alt="" width="52" height="52"><b>⌘ Taste</b><span class="d">A clipboard that learns what you like.</span><span class="tag">Mac</span></a></li>
+      <li><a href="/loopstack/"><img class="prod-icon" src="/assets/loopstack/loopstack-icon.png" alt="" width="52" height="52"><b>LoopStack</b><span class="d">Notes beside your Loop data.</span><span class="tag">Mac</span></a></li>
+    </ul>
+  </div>
 </section>
 
 <section class="playdraft" id="playdraft">
@@ -180,26 +186,46 @@
   </div>
 </section>
 
+<section class="playdraft band-line" id="loopstack" aria-labelledby="loopstack-title">
+  <div class="wrap split">
+    <div class="pd-copy">
+      <p class="kicker"><span class="tick" aria-hidden="true"></span>Free · Mac with Apple silicon</p>
+      <h2 id="loopstack-title">LoopStack</h2>
+      <p class="lede">A notebook for people who use Loop. Keep notes beside your Loop data, compare similar days, and bring a clearer question to your next visit.</p>
+      <div class="store">
+        <a class="btn" href="/loopstack/">See LoopStack</a>
+        <p class="store-note">Free download for Mac. Starts on sample data.</p>
+      </div>
+    </div>
+    <div class="pd-visual">
+      <a class="screen" href="/loopstack/" aria-label="See LoopStack">
+        <img src="/assets/loopstack/dashboard-sample.jpg" width="1800" height="1125"
+             alt="The LoopStack dashboard on a synthetic sample patient." loading="lazy" decoding="async">
+      </a>
+    </div>
+  </div>
+</section>
+
 <section class="studio" id="studio">
   <svg class="watermark" viewBox="0 0 135.41 182.13" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <path d="M62.1,159.36l-29.74-.3-.16-19.16-32.2-.48L.51,62.4C2.1,31.79,25.71,7.09,55.06,1.31c40.99-8.07,80.19,22.22,80.23,64.25l.12,116.53-72.99.04-.32-22.77ZM78.98,67.86l-.15-22.22c-.04-5.45-6.4-8.46-10.98-8.08-4.81.4-9.73,4.33-9.7,9.8l.13,21.05c.03,5.4,5.83,8.29,10.5,8.22s10.23-2.89,10.19-8.77Z"/>
   </svg>
   <div class="wrap">
     <p class="kicker"><span class="tick" aria-hidden="true"></span>The studio</p>
-    <h2><span class="hl">One game</span> at a time.</h2>
-    <p class="lede">OTC Games is the working name of <strong>OverscrollTactics LLC</strong>, an independent game studio building and publishing its own original titles — starting with PlayDraft.</p>
+    <h2><span class="hl">One person</span>, three apps.</h2>
+    <p class="lede">OTC is the working name of <strong>Overscroll Tactics Company LLC</strong>. It designs, builds and publishes its own apps: a drafting game for iPhone, and two Mac apps, one for your clipboard and one for your Loop data.</p>
     <dl class="facts" id="contact">
       <div>
         <dt>Legal entity</dt>
-        <dd>OverscrollTactics LLC</dd>
+        <dd>Overscroll Tactics Company LLC</dd>
       </div>
       <div>
         <dt>Operating name</dt>
-        <dd>OTC Games</dd>
+        <dd>OTC</dd>
       </div>
       <div>
-        <dt>First title</dt>
-        <dd>PlayDraft — iPhone</dd>
+        <dt>Apps</dt>
+        <dd>PlayDraft (iPhone), ⌘ Taste (Mac), LoopStack (Mac)</dd>
       </div>
       <div>
         <dt>Contact</dt>
@@ -213,7 +239,7 @@
 <footer class="site-foot">
   <div class="wrap foot-row">
     <img class="foot-type" src="/assets/img/type.svg" alt="OTC" width="66" height="22">
-    <p>© 2026 OverscrollTactics LLC. All rights reserved.</p>
+    <p>© 2026 Overscroll Tactics Company LLC. All rights reserved.</p>
     <nav class="foot-links" aria-label="Legal">
       <a href="/privacy.html">Privacy</a>
       <a href="/terms.html">Terms</a>
