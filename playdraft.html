@@ -10,7 +10,7 @@
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="PlayDraft — Draft anything draftable.">
-<meta property="og:description" content="Pick a pack, invite your friends, snake draft, then compare lineups. Free on iPhone. From OTC Games.">
+<meta property="og:description" content="Pick a pack, invite your friends, snake draft, then compare lineups. Free on iPhone. From OTC.">
 <meta property="og:url" content="https://overscrolltactics.com/playdraft.html">
 <meta property="og:image" content="https://overscrolltactics.com/assets/video/playdraft-v2-poster.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -24,13 +24,13 @@
   "applicationCategory": "GameApplication",
   "operatingSystem": "iOS",
   "description": "PlayDraft is a social drafting game for iPhone. Pick a pack or make your own, invite 2 to 7 friends to a private room, snake draft on a 2-minute or 8-hour clock, then compare lineups.",
-  "author": { "@type": "Organization", "name": "OverscrollTactics LLC", "alternateName": "OTC Games" },
+  "author": { "@type": "Organization", "name": "Overscroll Tactics Company LLC", "alternateName": "OTC" },
   "url": "https://overscrolltactics.com/playdraft.html",
   "installUrl": "https://apps.apple.com/us/app/playdraft/id6772778228"
 }
 </script>
 </head>
-<body class="pd-page">
+<body class="pd-page has-app">
 <a class="skip" href="#pitch">Skip to content</a>
 
 <header class="site-head">
@@ -39,11 +39,23 @@
     <img class="brand-type" src="/assets/img/type.svg" alt="OTC" width="78" height="26">
   </a>
   <nav class="site-nav" aria-label="Site">
-    <a href="/playdraft.html">PlayDraft</a>
+    <a href="/#apps">Apps</a>
     <a href="/#studio">Studio</a>
-    <a href="/#contact">Contact</a>
+    <a href="/support.html">Support</a>
   </nav>
 </header>
+<nav class="prod-bar" aria-label="PlayDraft">
+  <div class="prod-inner">
+    <a class="prod-name" href="/playdraft.html"><img class="prod-icon" src="/assets/img/playdraft-icon.png" alt="" width="26" height="26">PlayDraft</a>
+    <div class="prod-links">
+      <a href="/playdraft.html#tutorial">How it plays</a>
+      <a href="/playdraft.html#packs">Packs</a>
+      <a href="/playdraft.html#custom">Make your own</a>
+      <a href="/privacy-playdraft.html">Privacy</a>
+    </div>
+    <a class="prod-cta" href="https://apps.apple.com/us/app/playdraft/id6772778228">Free on the App Store</a>
+  </div>
+</nav>
 
 <main>
 
@@ -64,25 +76,33 @@
         <p class="cta-note">Free on iPhone. No subscriptions.</p>
       </div>
       <ul class="pd-quiet">
-        <li><a href="#pitch">How it plays</a></li>
+        <li><a href="#tutorial">Watch the tutorial</a></li>
         <li><a href="#packs">Fourteen packs</a></li>
         <li><a href="#custom">Make your own</a></li>
         <li><a href="#download">Start drafting</a></li>
       </ul>
     </div>
     <div class="panel pd-media">
-      <!-- v2 "How to Play" reel (tutorial v5, landscape case-study cut,
-           2026-10-13). The v13 reel files beside it are retired. -->
+      <!-- Hero reel: the full v2 tutorial, silent and sized to the frame it
+           actually renders at (896px), so it autoplays as ambient motion
+           instead of sitting behind a play button. The narrated version with
+           captions lives at #tutorial. Loops gracefully because the reel ends
+           on the brand card. -->
       <div class="screen">
-        <video poster="/assets/video/playdraft-v2-poster.jpg"
-               width="1920" height="1080" controls loop muted playsinline preload="metadata"
-               aria-label="How to Play reel: pick a pack or make it custom, set your rules and invite friends, find your pick and build your lineup on the clock, then share the recap as an image or text">
-          <source src="/assets/video/playdraft-v2.webm" type="video/webm">
-          <source src="/assets/video/playdraft-v2.mp4" type="video/mp4">
-          <!-- Chapter titles are in the picture; this track carries the
-               narration as selectable captions where supported. -->
-          <track kind="captions" src="/assets/video/playdraft-v2.vtt" srclang="en" label="English" default>
+        <video id="hero-reel" class="reel-loop"
+               poster="/assets/video/playdraft-hero-poster.jpg"
+               width="896" height="504"
+               autoplay loop muted playsinline preload="auto" tabindex="-1"
+               aria-hidden="true">
+          <source src="/assets/video/playdraft-hero.webm" type="video/webm">
+          <source src="/assets/video/playdraft-hero.mp4" type="video/mp4">
         </video>
+        <!-- Auto-playing motion runs past five seconds, so it has to be
+             stoppable (WCAG 2.2.2). -->
+        <button class="reel-toggle" id="hero-reel-toggle" type="button"
+                aria-controls="hero-reel" aria-label="Pause the preview">
+          <span class="reel-toggle-icon" aria-hidden="true"></span>
+        </button>
       </div>
     </div>
   </div>
@@ -121,6 +141,29 @@
         <p>The recap shows every lineup and the full pick order. Share it as an image or as text, then draft again.</p>
       </li>
     </ol>
+  </div>
+</section>
+
+<section class="band band-line" id="tutorial" aria-labelledby="tutorial-title">
+  <div class="wrap">
+    <div class="section-head">
+      <h2 id="tutorial-title">Watch a draft, start to finish</h2>
+      <p>The same reel with narration and captions. Two and a half minutes of
+         reading, or thirty-three seconds of watching.</p>
+    </div>
+    <!-- Full-quality narrated cut. preload="none" keeps 8MB off the page until
+         someone actually asks for it. -->
+    <div class="screen">
+      <video poster="/assets/video/playdraft-v2-poster.jpg"
+             width="1920" height="1080" controls playsinline preload="none"
+             aria-label="How to Play reel: pick a pack or make it custom, set your rules and invite friends, find your pick and build your lineup on the clock, then share the recap as an image or text">
+        <source src="/assets/video/playdraft-v2.webm" type="video/webm">
+        <source src="/assets/video/playdraft-v2.mp4" type="video/mp4">
+        <!-- Chapter titles are in the picture; this track carries the
+             narration as selectable captions where supported. -->
+        <track kind="captions" src="/assets/video/playdraft-v2.vtt" srclang="en" label="English" default>
+      </video>
+    </div>
   </div>
 </section>
 
@@ -284,7 +327,7 @@
 <footer class="site-foot">
   <div class="wrap foot-row">
     <img class="foot-type" src="/assets/img/type.svg" alt="OTC" width="66" height="22">
-    <p>© 2026 OverscrollTactics LLC. All rights reserved.</p>
+    <p>© 2026 Overscroll Tactics Company LLC. All rights reserved.</p>
     <nav class="foot-links" aria-label="Legal">
       <a href="/privacy.html">Privacy</a>
       <a href="/terms.html">Terms</a>
@@ -293,5 +336,6 @@
     </nav>
   </div>
 </footer>
+<script src="/assets/js/reel.js" defer></script>
 </body>
 </html>

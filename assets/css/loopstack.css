@@ -1,0 +1,153 @@
+/* LoopStack product page (/loopstack/).
+   The page wears the site: Montserrat, paper, ink, hairlines.
+   LoopStack brings one colour of its own: the product green, used only for the
+   download action and the step numbers, always with dark ink on it. */
+
+.ls-page {
+  --ls-green: #5cc25c;
+  --ls-green-hover: #4fb34f;
+  --ls-green-ink: #2e7d32;
+  --ls-green-soft: #e8f6e8;
+}
+
+/* ----- Hero ----- */
+
+.ls-stage {
+  padding: clamp(6.5rem, 13vw, 9rem) 0 clamp(3rem, 6vw, 4.5rem);
+  overflow-x: clip;
+}
+.ls-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
+  gap: clamp(1.5rem, 4vw, 4rem);
+  align-items: end;
+}
+.ls-title {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.75rem, 2vw, 1.1rem);
+  margin: 0 0 0.9rem;
+  font-size: clamp(2.5rem, 1.6rem + 4.2vw, 4.75rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+.ls-title img {
+  width: clamp(3rem, 2.2rem + 3vw, 4.5rem);
+  height: auto;
+  border-radius: 22%;
+  flex: 0 0 auto;
+}
+.ls-sub {
+  margin: 0 0 1.5rem;
+  font-size: clamp(1.125rem, 1rem + 0.6vw, 1.4rem);
+  font-weight: 600;
+  line-height: 1.35;
+  max-width: 22ch;
+}
+.ls-hero .lede { max-width: 42ch; margin-bottom: 1.75rem; }
+.ls-hero .pd-meta { margin: 0; }
+.ls-page .btn,
+.ls-page .btn-ghost { border-radius: 999px; }
+
+/* The one green action. Dark ink on green passes 4.5:1; focus is a ring in ink. */
+.ls-page .btn-ls {
+  background: var(--ls-green);
+  color: var(--ink);
+}
+.ls-page .btn-ls:hover { background: var(--ls-green-hover); }
+.ls-page a:focus-visible,
+.ls-page button:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+.ls-page .pd-download a:focus-visible { outline-color: var(--ls-green); }
+
+.ls-cta { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin-bottom: 0.9rem; }
+.ls-facts { margin: 0; font-size: 0.8125rem; color: var(--muted); line-height: 1.55; }
+.ls-facts a { color: inherit; }
+
+/* ----- Screenshot ----- */
+
+.ls-frame {
+  margin: clamp(2.5rem, 5vw, 3.5rem) 0 0;
+  padding: clamp(0.6rem, 2vw, 1.75rem);
+  background: var(--surface);
+  border-radius: var(--r-panel);
+}
+.ls-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: calc(var(--r-panel) - 0.5rem);
+  box-shadow: 0 1px 2px rgba(24, 24, 23, 0.06), 0 8px 24px rgba(24, 24, 23, 0.08);
+}
+.ls-frame figcaption { margin: 0.9rem 0.25rem 0; font-size: 0.8125rem; color: var(--muted); }
+
+/* ----- Steps: the site's loop cards, numbered in product green ink ----- */
+
+.ls-page .loop li::before { color: var(--ls-green-ink); }
+.studio h2 { max-width: 17ch; }
+
+/* ----- Share ----- */
+
+.ls-share-note {
+  margin: clamp(1.75rem, 4vw, 2.5rem) 0 0;
+  padding: 1.25rem 1.4rem;
+  background: var(--ls-green-soft);
+  border-radius: var(--r-card);
+  line-height: 1.6;
+  max-width: 62ch;
+}
+.ls-share-note a { color: var(--ink); font-weight: 600; }
+
+/* ----- Download panel: the site's dark panel, with a green action ----- */
+
+.ls-page .pd-download-link { background: var(--ls-green); }
+.ls-page .pd-download-link:hover { background: #6fd06f; }
+.ls-page .pd-download-link strong span { color: var(--ink); }
+.ls-links { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; margin: 0; padding: 0; list-style: none; font-size: 0.875rem; }
+.ls-links a { color: var(--band-text); }
+.ls-sum {
+  margin: 0;
+  max-width: 22rem;
+  font-size: 0.6875rem;
+  line-height: 1.5;
+  color: var(--band-muted);
+  overflow-wrap: anywhere;
+}
+.ls-sum code { font-size: inherit; }
+.ls-gate { margin: 1rem 0 0; max-width: 46ch; font-size: 0.875rem; color: var(--band-muted); line-height: 1.55; }
+.ls-gate a { color: var(--band-text); }
+
+/* ----- Requests and questions ----- */
+
+.ls-ask { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+.ls-ask > div {
+  display: grid;
+  align-content: start;
+  gap: 0.75rem;
+  background: var(--surface);
+  border-radius: var(--r-card);
+  padding: 1.6rem 1.4rem 1.75rem;
+}
+.ls-ask h3 { margin: 0; font-size: 1.125rem; font-weight: 600; }
+.ls-ask p { margin: 0; color: var(--muted); line-height: 1.55; font-size: 0.9375rem; }
+.ls-ask .btn { justify-self: start; }
+.ls-ask-note { margin: 1.25rem 0 0; font-size: 0.875rem; color: var(--muted); line-height: 1.6; max-width: 62ch; }
+.ls-ask-note a { color: var(--ink); }
+
+.ls-fine { margin: 0; font-size: 0.8125rem; color: var(--muted); line-height: 1.6; max-width: 70ch; }
+
+@media (max-width: 1080px) {
+  .ls-hero { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 640px) {
+  .ls-ask { grid-template-columns: minmax(0, 1fr); }
+  .ls-cta .btn,
+  .ls-cta .btn-ghost { width: 100%; text-align: center; }
+}
+@media (max-width: 420px) {
+  /* Three product names need a little more room than the site's nav allows at 320px. */
+  .ls-page .site-nav { gap: 0.55rem; }
+  .ls-page .site-nav a { letter-spacing: 0.04em; }
+}
